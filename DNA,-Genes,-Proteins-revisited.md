@@ -44,14 +44,15 @@ these protein functions are hard-coded into the environment
 
 # onCellRun:
 	CellObj:
-		proteins_present: [protCode1, protCode2]
+		proteins_present: [protCode1, protCode2]  # list of proteins present and not silenced
 		
 
  ## 1. produce proteins
 	foreach "activated" gene (foreach activator prot. present, foreach gene activated by this protein)
-		if silencer not present
-			produce_protein # add protein to proteins_present
-			execute protein functions
+            if silencer not present:
+		produce_protein # add protein to proteins_present
+
+            execute protein function(s)
 
 
 
