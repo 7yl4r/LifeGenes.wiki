@@ -1,5 +1,3 @@
-Welcome to the LifeGenes wiki!
-
 # Understanding The Cell Class #
 The genome of cell can tell you nearly everything about a cell, but it is often helpful to identify traits and expressions as well. In LifeGenes the cell class contains these three types of information: genome, traits, and properties. The genome is simply a character string listing of base-pairs representing the DNA of the cell. The traits represent values which remain constant throughout the cell's life which are calculated using only the DNA string. Information calculated from traits, the environment, or anywhere else falls into the category of cell properties. 
 
