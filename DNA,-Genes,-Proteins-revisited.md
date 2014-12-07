@@ -22,7 +22,7 @@ Some protein codes are hard-coded to UI and environmental functions, but most ar
 
 Hard-coded protein codes can represent input or output. Inputs are used by becoming activators for other proteins, outputs are used when a Gene produces the output protein. 
 
-# === HARD-CODED PROTEIN CODES (INPUT): === 
+# HARD-CODED PROTEIN CODES (INPUT):
 these proteins are hard-coded into the environment
     * onclick: when the cell has been clicked (within last few generations?)
     * onmouseover: when the cell is hovered over (within last few generations?)
@@ -30,7 +30,7 @@ these proteins are hard-coded into the environment
     * undercrowded: the cell has < certain # of neighbors
     * allwaysOn: 
 	
-# === HARD-CODED PROTEIN FUNCTIONS (OUTPUT): ==
+# HARD-CODED PROTEIN FUNCTIONS (OUTPUT):
 these protein functions are hard-coded into the environment
     * color: color display is changed by given val [-FFFFFF, +FFFFFF]
     * move: cell moves to neighbor # given by val [1,2,3,4, 6,7,8,9]
