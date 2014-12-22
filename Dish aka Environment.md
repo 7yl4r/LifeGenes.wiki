@@ -51,6 +51,7 @@ protein values reset with each run. steps are:
 protein values build up over time and are never reset. Proteins must be 
 
 ##### GoL-like implementation (actual GoL not possible?) #####
+```python
 # ITERATION 1
 0 0 0 0 0     before (live/dead 1/0)
 0 3 3 3 0     cellEther having been inserted manually
@@ -95,6 +96,7 @@ protein values build up over time and are never reset. Proteins must be
 # step 3: hard-coded protein responses
 0 0 1 0 0     Notice the cells killed by cellDeath
 0 0 0 0 0     new cellDeath concentration (was consumed by cell deaths)
+```
 
 #### decay ####
 TODO
