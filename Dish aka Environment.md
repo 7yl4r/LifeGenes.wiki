@@ -48,7 +48,11 @@ protein values reset with each run. steps are:
 
 ```
 #### "cumulative": ####
-protein values build up over time and are never reset. Proteins must be 
+protein values build up over time and are never reset. Proteins must be consumed to go away. Steps for each run() are:
+
+1. perform hard-coded responses for each cell based on proteins nearby
+2. compute protein outputs for each cell
+3. diffuse outputs to neighbors
 
 ##### GoL-like implementation (actual GoL not possible?) #####
 ```python
